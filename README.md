@@ -56,7 +56,7 @@ echo $LT_USERNAME
 **Step 1: Open Repository in Gitpod**
 
 ```bash
-https://gitpod.io/#https://github.com/hemantmahajan07/selenium-advanced-test/tree/master
+https://gitpod.io/#https://github.com/hemantmahajan07/selenium-advanced-test/
 ```
 
 **Step 2: Install Dependencies**
