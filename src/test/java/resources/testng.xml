@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="LambdaTest Selenium Advanced Suite" parallel="classes" thread-count="2">
+	<parameter name="runMode" value="cloud"/>
+	<parameter name="baseURL" value="https://www.lambdatest.com/"/>
+	<listeners>
+	    <listener class-name="listeners.LambdaTestListener"/>
+	</listeners>
+    <!-- Windows -->
+    <test name="Chrome Windows">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="browserVersion" value="128.0"/>
+        <parameter name="os" value="Windows"/>
+        <parameter name="osVersion" value="10"/>
+        <classes>
+            <class name="tests.ParallelCrossBrowserTest"/>
+        </classes>
+    </test>
+
+   <!-- macOS -->
+   <test name="Edge macOS">
+        <parameter name="browser" value="edge"/>
+        <parameter name="browserVersion" value="127.0"/>
+        <parameter name="os" value="macOS"/>
+        <parameter name="osVersion" value="Ventura"/>
+        <classes>
+            <class name="tests.ParallelCrossBrowserTest"/>
+        </classes>
+    </test>
+
+</suite>
